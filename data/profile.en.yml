@@ -4,10 +4,7 @@ navbar_name: "王汝振"
 
 positions:
 - name: Professor / Ph.D. Supervisor
-  # logo: /assets/images/badges/MIT_Social_circle.png
-
-# 增加单位信息，避免左侧竖排
-affiliation: College of Life Sciences, Hebei University
+- name: College of Life Sciences, Hebei University
 
 email: "ruzhenwang@hbu.edu.cn"
 # cv_link: link-to-your-cv-file
