@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HUGO_VERSION: 0.115.4
+      HUGO_MODULE_PROXY: "https://goproxy.cn,direct"
     steps:
       - name: Install Hugo CLI
         run: |
