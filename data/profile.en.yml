@@ -29,28 +29,34 @@ short_bio: >-
 portrait_url: /assets/images/photos/portrait.jpg
 education:
 - name: Hebei University
+  logo: /assets/images/empty_300x200.png
   position: Professor, College of Life Sciences
   date: 2025 - Present
 - name: Institute of Applied Ecology, CAS
+  logo: /assets/images/empty_300x200.png
   position: Research Professor
   date: 2021 - 2024
 - name: The University of Sydney
+  logo: /assets/images/empty_300x200.png
   position: Visiting Scholar
   date: 2019 - 2020
 - name: Institute of Applied Ecology, CAS
+  logo: /assets/images/empty_300x200.png
   position: Associate Professor
   date: 2017 - 2021
 - name: Institute of Applied Ecology, CAS
+  logo: /assets/images/empty_300x200.png
   position: Assistant Professor
   date: 2015 - 2017
 - name: Institute of Applied Ecology, CAS
+  logo: /assets/images/empty_300x200.png
   position: Ph.D. in Ecology
   date: 2010 - 2015
 - name: Purdue University
+  logo: /assets/images/empty_300x200.png
   position: Joint Ph.D. Program
   date: 2012 - 2013
 - name: Qufu Normal University
+  logo: /assets/images/empty_300x200.png
   position: B.S. in Biology
   date: 2006 - 2010
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
