@@ -1,32 +1,38 @@
-primary_name: "王汝振"
+primary_name: "Ruzhen Wang"
 secondary_name: ""
-navbar_name: "王汝振"
+navbar_name: "Wang Lab"
 
 positions:
-- name: Professor / Ph.D. Supervisor
+- name: Professor / Ph.D. Supervisor / Academic Vice Dean
 - name: College of Life Sciences, Hebei University
 
 email: "ruzhenwang@hbu.edu.cn"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
 github: CSY11223
-#twitter: your_twitter_id  # Do not include the '@' symbol
-# wechat_qrcode: /assets/images/etc/wechat.jpg
-# wechat_prompt: >-
-#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
 
-short_bio_text_justify: false
 short_bio: >-
   <p>
-    Our research group focuses on the mechanisms of root nitrogen redistribution and the coupling relationship with rhizosphere nitrogen cycling functional genes.
+    Dr. Ruzhen Wang (born in 1988, Liaocheng, Shandong) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022), Hebei Yanzhao Young Scientist, and Hebei Top Talent. His research focuses on element cycling and biogeochemical mechanisms in grassland ecosystems.
   </p>
   <p>
-    We welcome undergraduate and graduate students interested in plant nutrition and agricultural ecology to join us!
+    He has published 41 SCI papers as first or corresponding author in prestigious journals such as Trends in Plant Science, Global Change Biology, and New Phytologist, with over 3,000 total citations and an H-index of 32.
   </p>
+  <h4><strong>Academic Services:</strong></h4>
+  <ul>
+    <li>Editorial Board Member, <em>Global Change Biology</em></li>
+    <li>Subject Editor, <em>Plant and Soil</em></li>
+    <li>Editorial Board Member, <em>Chinese Journal of Applied Ecology</em></li>
+    <li>Council Member, Chinese Society of Plant Nutrition and Fertilizer</li>
+  </ul>
+  <h4><strong>Research Projects:</strong></h4>
+  <ul>
+    <li>National Science Fund for Excellent Young Scholars</li>
+    <li>National Natural Science Foundation of China (General Program, 2 projects)</li>
+    <li>National Key R&D Program Sub-project (2 projects)</li>
+    <li>Hebei Provincial Natural Science Foundation for Innovative Research Groups</li>
+  </ul>
 
 portrait_url: /assets/images/photos/portrait.jpg
+
 education:
 - name: Hebei University
   logo: /assets/images/empty_300x200.png
@@ -60,3 +66,10 @@ education:
   logo: /assets/images/empty_300x200.png
   position: B.S. in Biology
   date: 2006 - 2010
+
+awards:
+- name: National Science Fund for Excellent Young Scholars
+  date: 2022
+- name: CAS President's Excellent Award
+- name: Hebei Yanzhao Young Scientist
+- name: Hebei Top Talent
