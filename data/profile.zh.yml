@@ -18,36 +18,26 @@ short_bio: >-
     <li><strong>根际氮循环与功能基因：</strong>解析根际微生态系统中氮循环功能基因的耦合关系与调控机制。</li>
     <li><strong>草地生态系统元素循环：</strong>研究草地生态系统碳氮磷等元素的生物地球化学循环对全球变化的响应。</li>
   </ul>
+  
   <h4><strong>导师简介</strong></h4>
   <p>王汝振，1988年生，山东聊城人。河北大学教授，国家优秀青年科学基金获得者（2022年）、河北省燕赵青年科学家、中国科学院青促会会员。</p>
   <p>以第一或通讯作者在 <em>Trends in Plant Science</em> 等国际权威期刊发表SCI论文41篇，总引用超过3000次，H因子32。</p>
+  
   <h4><strong>学术兼职与项目</strong></h4>
   <p>担任《Global Change Biology》编委、《Plant and Soil》领域编辑；主持国家优青、面上项目等多项科研课题。</p>
 
-education:
-- name: 河北大学
-  logo: /assets/images/empty_300x200.png
-  position: 生命科学学院 教授
-  date: 2025 - 至今
-- name: 中科院沈阳应用生态所
-  logo: /assets/images/empty_300x200.png
-  position: 研究员
-  date: 2021 - 2024
-- name: 澳大利亚悉尼大学
-  logo: /assets/images/empty_300x200.png
-  position: 访问学者
-  date: 2019 - 2020
-- name: 中科院沈阳应用生态所
-  logo: /assets/images/empty_300x200.png
-  position: 副研究员
-  date: 2017 - 2021
-- name: 中科院沈阳应用生态所
-  logo: /assets/images/empty_300x200.png
-  position: 生态学 博士
-  date: 2010 - 2015
+  <h4><strong>教育与工作经历</strong></h4>
+  <ul>
+    <li>2025 - 至今：河北大学生命科学学院 教授</li>
+    <li>2021 - 2024：中科院沈阳应用生态所 研究员</li>
+    <li>2019 - 2020：澳大利亚悉尼大学 访问学者</li>
+    <li>2017 - 2021：中科院沈阳应用生态所 副研究员</li>
+    <li>2010 - 2015：中科院沈阳应用生态所 生态学 博士</li>
+  </ul>
 
-awards:
-- name: 国家优秀青年科学基金
-  date: 2022
-- name: 中国科学院院长优秀奖
-- name: 河北省燕赵青年科学家
+  <h4><strong>主要荣誉</strong></h4>
+  <ul>
+    <li>国家优秀青年科学基金（2022年）</li>
+    <li>中国科学院院长优秀奖</li>
+    <li>河北省燕赵青年科学家</li>
+  </ul>
