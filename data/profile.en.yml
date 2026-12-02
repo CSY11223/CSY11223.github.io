@@ -18,36 +18,26 @@ short_bio: >-
     <li><strong>Rhizosphere Nitrogen Cycling:</strong> Unraveling the coupling relationship and regulatory mechanisms of nitrogen cycling functional genes in the rhizosphere microbiome.</li>
     <li><strong>Grassland Ecosystem Element Cycling:</strong> Studying the biogeochemical cycles of carbon, nitrogen, and phosphorus in grassland ecosystems.</li>
   </ul>
+  
   <h4><strong>About the PI</strong></h4>
   <p>Dr. Ruzhen Wang (born in 1988) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022) and Hebei Yanzhao Young Scientist.</p>
   <p>He has published 41 SCI papers as first or corresponding author in prestigious journals such as <em>Trends in Plant Science</em>, with over 3,000 total citations and an H-index of 32.</p>
+  
   <h4><strong>Academic Services & Projects</strong></h4>
   <p>He serves as an Editorial Board Member for <em>Global Change Biology</em> and Subject Editor for <em>Plant and Soil</em>, and leads multiple research projects including the National Science Fund for Excellent Young Scholars.</p>
 
-education:
-- name: Hebei University
-  logo: /assets/images/empty_300x200.png
-  position: Professor, College of Life Sciences
-  date: 2025 - Present
-- name: Institute of Applied Ecology, CAS
-  logo: /assets/images/empty_300x200.png
-  position: Research Professor
-  date: 2021 - 2024
-- name: The University of Sydney
-  logo: /assets/images/empty_300x200.png
-  position: Visiting Scholar
-  date: 2019 - 2020
-- name: Institute of Applied Ecology, CAS
-  logo: /assets/images/empty_300x200.png
-  position: Associate Professor
-  date: 2017 - 2021
-- name: Institute of Applied Ecology, CAS
-  logo: /assets/images/empty_300x200.png
-  position: Ph.D. in Ecology
-  date: 2010 - 2015
+  <h4><strong>Education & Experience</strong></h4>
+  <ul>
+    <li>2025 - Present: Professor, College of Life Sciences, Hebei University</li>
+    <li>2021 - 2024: Research Professor, Institute of Applied Ecology, CAS</li>
+    <li>2019 - 2020: Visiting Scholar, The University of Sydney</li>
+    <li>2017 - 2021: Associate Professor, Institute of Applied Ecology, CAS</li>
+    <li>2010 - 2015: Ph.D. in Ecology, Institute of Applied Ecology, CAS</li>
+  </ul>
 
-awards:
-- name: National Science Fund for Excellent Young Scholars
-  date: 2022
-- name: CAS President's Excellent Award
-- name: Hebei Yanzhao Young Scientist
+  <h4><strong>Honors & Awards</strong></h4>
+  <ul>
+    <li>National Science Fund for Excellent Young Scholars (2022)</li>
+    <li>CAS President's Excellent Award</li>
+    <li>Hebei Yanzhao Young Scientist</li>
+  </ul>
