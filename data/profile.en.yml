@@ -12,32 +12,31 @@ github: CSY11223
 portrait_url: /assets/images/photos/portrait.jpg
 
 short_bio: >-
-  ### Research Directions
+  <h3 style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">Research Directions</h3>
+  <ul style="margin-bottom: 25px; padding-left: 20px; line-height: 1.6;">
+    <li style="margin-bottom: 6px;"><strong>Root Nitrogen Redistribution:</strong> Investigating root nitrogen remobilization and transport mechanisms to improve nitrogen use efficiency.</li>
+    <li style="margin-bottom: 6px;"><strong>Rhizosphere Nitrogen Cycling:</strong> Unraveling the coupling relationship and regulatory mechanisms of nitrogen cycling functional genes (e.g., <em>nifA</em>, <em>nirK</em>) in the rhizosphere microbiome.</li>
+    <li style="margin-bottom: 6px;"><strong>Grassland Ecosystem Element Cycling:</strong> Studying the biogeochemical cycles of carbon, nitrogen, and phosphorus in grassland ecosystems under global change.</li>
+  </ul>
 
-  * **Root Nitrogen Redistribution:** Investigating root nitrogen remobilization and transport mechanisms to improve nitrogen use efficiency.
-  * **Rhizosphere Nitrogen Cycling:** Unraveling the coupling relationship and regulatory mechanisms of nitrogen cycling functional genes (e.g., *nifA*, *nirK*) in the rhizosphere microbiome.
-  * **Grassland Ecosystem Element Cycling:** Studying the biogeochemical cycles of carbon, nitrogen, and phosphorus in grassland ecosystems under global change.
+  <h3 style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">About the PI</h3>
+  <p style="margin-bottom: 10px; line-height: 1.6;">Dr. Ruzhen Wang (born in 1988, Liaocheng, Shandong) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022), Hebei Yanzhao Young Scientist, and Hebei Top Talent. His research focuses on element cycling and biogeochemical mechanisms in grassland ecosystems.</p>
+  <p style="margin-bottom: 25px; line-height: 1.6;">He has published 41 SCI papers as first or corresponding author in prestigious journals such as <em>Trends in Plant Science</em>, <em>Global Change Biology</em>, and <em>New Phytologist</em>, with over 3,000 total citations and an H-index of 32.</p>
 
-  ---
+  <h4 style="font-size: 16px; font-weight: bold; margin-bottom: 10px;">Academic Services</h4>
+  <ul style="margin-bottom: 25px; padding-left: 20px; line-height: 1.6;">
+    <li style="margin-bottom: 6px;">Editorial Board Member, <em>Global Change Biology</em></li>
+    <li style="margin-bottom: 6px;">Subject Editor, <em>Plant and Soil</em></li>
+    <li style="margin-bottom: 6px;">Editorial Board Member, <em>Chinese Journal of Applied Ecology</em></li>
+    <li style="margin-bottom: 6px;">Council Member, Chinese Society of Plant Nutrition and Fertilizer</li>
+  </ul>
 
-  ### About the PI
-
-  Dr. Ruzhen Wang (born in 1988, Liaocheng, Shandong) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022), Hebei Yanzhao Young Scientist, and Hebei Top Talent. His research focuses on element cycling and biogeochemical mechanisms in grassland ecosystems.
-
-  He has published 41 SCI papers as first or corresponding author in prestigious journals such as *Trends in Plant Science*, *Global Change Biology*, and *New Phytologist*, with over 3,000 total citations and an H-index of 32.
-
-  #### Academic Services
-
-  * Editorial Board Member, *Global Change Biology*
-  * Subject Editor, *Plant and Soil*
-  * Editorial Board Member, *Chinese Journal of Applied Ecology*
-  * Council Member, Chinese Society of Plant Nutrition and Fertilizer
-
-  #### Research Projects
-
-  * National Science Fund for Excellent Young Scholars
-  * National Natural Science Foundation of China (General Program, 2 projects)
-  * National Key R&D Program Sub-project (2 projects)
+  <h4 style="font-size: 16px; font-weight: bold; margin-bottom: 10px;">Research Projects</h4>
+  <ul style="padding-left: 20px; line-height: 1.6;">
+    <li style="margin-bottom: 6px;">National Science Fund for Excellent Young Scholars</li>
+    <li style="margin-bottom: 6px;">National Natural Science Foundation of China (General Program, 2 projects)</li>
+    <li style="margin-bottom: 6px;">National Key R&D Program Sub-project (2 projects)</li>
+  </ul>
 
 education:
 - name: Hebei University
@@ -78,4 +77,3 @@ awards:
   date: 2022
 - name: CAS President's Excellent Award
 - name: Hebei Yanzhao Young Scientist
-- name: Hebei Top Talent
