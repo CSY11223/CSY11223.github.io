@@ -12,31 +12,17 @@ github: CSY11223
 portrait_url: /assets/images/photos/portrait.jpg
 
 short_bio: >-
-  <h3 style="font-size: 22px; font-weight: bold; margin-bottom: 15px;">Research Directions</h3>
-  <ul style="margin-bottom: 30px; padding-left: 20px;">
-    <li style="margin-bottom: 10px;"><strong>Root Nitrogen Redistribution:</strong> Investigating root nitrogen remobilization and transport mechanisms to improve nitrogen use efficiency.</li>
-    <li style="margin-bottom: 10px;"><strong>Rhizosphere Nitrogen Cycling:</strong> Unraveling the coupling relationship and regulatory mechanisms of nitrogen cycling functional genes (e.g., <em>nifA</em>, <em>nirK</em>) in the rhizosphere microbiome.</li>
-    <li style="margin-bottom: 10px;"><strong>Grassland Ecosystem Element Cycling:</strong> Studying the biogeochemical cycles of carbon, nitrogen, and phosphorus in grassland ecosystems under global change.</li>
+  <h4><strong>Research Directions</strong></h4>
+  <ul>
+    <li><strong>Root Nitrogen Redistribution:</strong> Investigating root nitrogen remobilization and transport mechanisms to improve nitrogen use efficiency.</li>
+    <li><strong>Rhizosphere Nitrogen Cycling:</strong> Unraveling the coupling relationship and regulatory mechanisms of nitrogen cycling functional genes in the rhizosphere microbiome.</li>
+    <li><strong>Grassland Ecosystem Element Cycling:</strong> Studying the biogeochemical cycles of carbon, nitrogen, and phosphorus in grassland ecosystems.</li>
   </ul>
-
-  <h3 style="font-size: 22px; font-weight: bold; margin-bottom: 15px;">About the PI</h3>
-  <p style="margin-bottom: 15px; line-height: 1.6;">Dr. Ruzhen Wang (born in 1988, Liaocheng, Shandong) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022), Hebei Yanzhao Young Scientist, and Hebei Top Talent. His research focuses on element cycling and biogeochemical mechanisms in grassland ecosystems.</p>
-  <p style="margin-bottom: 30px; line-height: 1.6;">He has published 41 SCI papers as first or corresponding author in prestigious journals such as <em>Trends in Plant Science</em>, <em>Global Change Biology</em>, and <em>New Phytologist</em>, with over 3,000 total citations and an H-index of 32.</p>
-
-  <h4 style="font-size: 18px; font-weight: bold; margin-bottom: 15px;">Academic Services</h4>
-  <ul style="margin-bottom: 30px; padding-left: 20px;">
-    <li style="margin-bottom: 10px;">Editorial Board Member, <em>Global Change Biology</em></li>
-    <li style="margin-bottom: 10px;">Subject Editor, <em>Plant and Soil</em></li>
-    <li style="margin-bottom: 10px;">Editorial Board Member, <em>Chinese Journal of Applied Ecology</em></li>
-    <li style="margin-bottom: 10px;">Council Member, Chinese Society of Plant Nutrition and Fertilizer</li>
-  </ul>
-
-  <h4 style="font-size: 18px; font-weight: bold; margin-bottom: 15px;">Research Projects</h4>
-  <ul style="padding-left: 20px;">
-    <li style="margin-bottom: 10px;">National Science Fund for Excellent Young Scholars</li>
-    <li style="margin-bottom: 10px;">National Natural Science Foundation of China (General Program, 2 projects)</li>
-    <li style="margin-bottom: 10px;">National Key R&D Program Sub-project (2 projects)</li>
-  </ul>
+  <h4><strong>About the PI</strong></h4>
+  <p>Dr. Ruzhen Wang (born in 1988) is a Professor at Hebei University. He is a recipient of the National Science Fund for Excellent Young Scholars (2022) and Hebei Yanzhao Young Scientist.</p>
+  <p>He has published 41 SCI papers as first or corresponding author in prestigious journals such as <em>Trends in Plant Science</em>, with over 3,000 total citations and an H-index of 32.</p>
+  <h4><strong>Academic Services & Projects</strong></h4>
+  <p>He serves as an Editorial Board Member for <em>Global Change Biology</em> and Subject Editor for <em>Plant and Soil</em>, and leads multiple research projects including the National Science Fund for Excellent Young Scholars.</p>
 
 education:
 - name: Hebei University
@@ -57,20 +43,8 @@ education:
   date: 2017 - 2021
 - name: Institute of Applied Ecology, CAS
   logo: /assets/images/empty_300x200.png
-  position: Assistant Professor
-  date: 2015 - 2017
-- name: Institute of Applied Ecology, CAS
-  logo: /assets/images/empty_300x200.png
   position: Ph.D. in Ecology
   date: 2010 - 2015
-- name: Purdue University
-  logo: /assets/images/empty_300x200.png
-  position: Joint Ph.D. Program
-  date: 2012 - 2013
-- name: Qufu Normal University
-  logo: /assets/images/empty_300x200.png
-  position: B.S. in Biology
-  date: 2006 - 2010
 
 awards:
 - name: National Science Fund for Excellent Young Scholars
