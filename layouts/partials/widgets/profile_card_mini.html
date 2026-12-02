@@ -40,9 +40,9 @@
 
                 <div class="row small">
                     <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ $profile.email }}">
-                            邮箱：{{ replace $profile.email "@" "(at)" }}
-                        </a>
+                       <a class="email-text" href="mailto:{{ $profile.email }}">
+  {{ if eq site.Language.Lang "zh" }}邮箱：{{ else }}Email: {{ end }}{{ replace $profile.email "@" " (at) " }}
+</a>
                     </div>
                 </div>
 
