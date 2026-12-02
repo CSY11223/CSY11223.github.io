@@ -1,20 +1,22 @@
 # BUG: baseURL must be set to empty string
-#      to avoid incorrect URL generation in multilingual sites
+# to avoid incorrect URL generation in multilingual sites
 baseURL = ""
-title = "Your Name"
+title = "Wang Lab"
 
 [languages]
   [languages.en]
     languageCode = "en-us"
     languageName = "English"
     weight = 1
+    title = "Wang Lab"
     [languages.en.params]
       language_abbr = "EN"
-  
+
   [languages.zh]
     languageCode = "zh-cn"
     languageName = "简体中文"
     weight = 2
+    title = "王汝振课题组"
     [languages.zh.params]
       language_abbr = "中文"
 
@@ -22,11 +24,8 @@ title = "Your Name"
   defaultMarkdownHandler = "goldmark"
   [markup.goldmark]
     [markup.goldmark.renderer]
-      unsafe = true  # Allow raw HTML in markdown
 
-[params]
-  # Site-wide parameters that can be accessed with .Site.Params
-  
+# ----------------- 顶部导航栏菜单配置 -----------------
 [menu]
   [[menu.main]]
     name = "Home"
@@ -36,14 +35,16 @@ title = "Your Name"
     [menu.main.params]
       en = "Home"
       zh = "首页"
+
   [[menu.main]]
-    name = "News"
-    url = "/news/"
+    name = "Team"
+    url = "/team/"
     weight = 2
-    identifier = "news"
+    identifier = "team"
     [menu.main.params]
-      en = "News"
-      zh = "新闻"
+      en = "Team"
+      zh = "团队"
+
   [[menu.main]]
     name = "Publications"
     url = "/publications/"
@@ -51,12 +52,13 @@ title = "Your Name"
     identifier = "publications"
     [menu.main.params]
       en = "Publications"
-      zh = "出版物"
+      zh = "发表论文"
+
   [[menu.main]]
-    name = "Showcase"
-    url = "/showcase/"
+    name = "Join Us"
+    url = "/join/"
     weight = 4
-    identifier = "showcase"
+    identifier = "join"
     [menu.main.params]
-      en = "Showcase"
-      zh = "展示"
+      en = "Join Us"
+      zh = "加入我们"
