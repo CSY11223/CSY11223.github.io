@@ -1,8 +1,21 @@
+primary_name: "王汝振"
+secondary_name: ""
+navbar_name: "王汝振课题组"
+
+positions:
+- name: 教授 / 博士生导师 / 学术副院长
+- name: 河北大学生命科学学院
+
+email: "ruzhenwang@hbu.edu.cn"
+github: CSY11223
+
+portrait_url: /assets/images/photos/portrait.jpg
+
 short_bio: >-
-  <h4><strong>Principal Investigator (PI)</strong></h4>
-  <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
-  <p style="margin-bottom: 5px;"><strong>Research interests:</strong> <em>Grassland Ecosystem Element Cycling; Root Nitrogen Redistribution; Rhizosphere Carbon and Nitrogen Processes</em></p>
-  <p style="margin-bottom: 30px;"><strong>Profiles:</strong> <a href="/zh/team/pi/">个人详细履历 (Read More)</a></p>
+  <h4><strong>课题组负责人 (PI)</strong></h4>
+  <p style="margin-bottom: 5px;"><strong>邮箱：</strong> ruzhenwang@hbu.edu.cn</p>
+  <p style="margin-bottom: 5px;"><strong>研究兴趣：</strong> <em>草地生态系统元素循环；根氮再分配机制；根际碳氮过程与调控</em></p>
+  <p style="margin-bottom: 30px;"><strong>详细履历：</strong> <a href="/zh/team/pi/">个人详细履历 (Read More)</a></p>
 
   <h4><strong>课题组成员</strong></h4>
   <ul>
