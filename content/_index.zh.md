@@ -2,6 +2,10 @@
 title: "首页"
 ---
 
+<div style="text-align: center; margin-bottom: 30px;">
+  <img src="/assets/images/lab_photo.jpg" alt="课题组大合影" style="width: 80%; max-width: 800px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+</div>
+
 ## 欢迎来到王汝振课题组
 
 本课题组依托河北大学生命科学学院，聚焦草地生态系统元素循环与根际微生态过程。课题组致力于揭示植物-土壤系统中碳、氮、磷等元素的生物地球化学循环机制，为草地生态系统的可持续管理提供理论支撑。
