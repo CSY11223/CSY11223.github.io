@@ -2,9 +2,7 @@
 title: "首页"
 ---
 
-<div style="text-align: center; margin-bottom: 30px;">
-  <img src="/assets/images/lab_photo.jpg" alt="课题组大合影" style="width: 80%; max-width: 800px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-</div>
+![课题组大合影](/assets/images/lab_photo.jpg)
 
 ## 欢迎来到王汝振课题组
 
