@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="row">
+  <!-- 左侧：王老师个人名片 -->
+  <div class="col-12 col-lg-4 mb-4">
+    {{ partial "widgets/profile_card_mini.html" . }}
+  </div>
+
+  <!-- 右侧：王老师简介 + 团队成员列表 -->
+  <div class="col-12 col-lg-8">
+    {{ partial "widgets/profile_card_bio_only.html" . }}
+    
+    <!-- 这里会显示你在 team/_index.md 里写的学生名单等文字 -->
+    <div class="mt-5 pt-4 border-top">
+      {{ .Content }}
+    </div>
+  </div>
+</div>
+{{ end }}
