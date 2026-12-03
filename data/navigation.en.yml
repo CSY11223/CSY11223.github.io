@@ -5,5 +5,7 @@ pages:
     url: /team/
   - name: Publications
     url: /publications/
+  - name: Announcements
+    url: /announcements/
   - name: Join Us
     url: /join/
