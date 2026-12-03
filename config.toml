@@ -54,11 +54,20 @@ title = "Wang Lab"
     [menu.main.params]
       en = "Publications"
       zh = "发表论文"
+      
+  [[menu.main]]
+    name = "Announcements"
+    url = "/announcements/"
+    weight = 4
+    identifier = "announcements"
+    [menu.main.params]
+      en = "Announcements"
+      zh = "通知公告"
 
   [[menu.main]]
     name = "Join Us"
     url = "/join/"
-    weight = 4
+    weight = 5
     identifier = "join"
     [menu.main.params]
       en = "Join Us"
