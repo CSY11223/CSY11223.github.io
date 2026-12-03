@@ -1,49 +1,11 @@
-primary_name: "王汝振"
-secondary_name: ""
-navbar_name: "王汝振课题组"
-
-positions:
-- name: 教授 / 博士生导师 / 学术副院长
-- name: 河北大学生命科学学院
-
-email: "ruzhenwang@hbu.edu.cn"
-#github: CSY11223
-
-portrait_url: /assets/images/photos/portrait.jpg
-
 short_bio: >-
-  <h4><strong>现任职位</strong></h4>
-  <ul>
-    <li>河北大学生命科学学院 教授、博士生导师、学术副院长</li>
-  </ul>
+  <h4><strong>Principal Investigator (PI)</strong></h4>
+  <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
+  <p style="margin-bottom: 5px;"><strong>Research interests:</strong> <em>Grassland Ecosystem Element Cycling; Root Nitrogen Redistribution; Rhizosphere Carbon and Nitrogen Processes</em></p>
+  <p style="margin-bottom: 30px;"><strong>Profiles:</strong> <a href="/zh/team/pi/">个人详细履历 (Read More)</a></p>
 
-  <h4><strong>研究方向</strong></h4>
+  <h4><strong>课题组成员</strong></h4>
   <ul>
-    <li><strong>草地生态系统元素循环：</strong>聚焦草地生态系统碳、氮、磷等元素的生物地球化学循环机制及其对全球变化的响应。</li>
-    <li><strong>根氮再分配机制：</strong>探究植物根系氮素的回收、转运与再分配过程，阐明根系储积氮磷的再利用与再生能力的关系。</li>
-    <li><strong>根际碳氮过程与调控：</strong>解析根际微域碳氮耦合过程及根际沉积碳分解的量化方法，揭示植物碳“投资”与氮磷收益的权衡关系。</li>
-  </ul>
-
-  <h4><strong>工作经历</strong></h4>
-  <ul>
-    <li>2025 – 至今：河北大学生命科学学院 教授</li>
-    <li>2021 – 2024：中国科学院沈阳应用生态研究所 研究员</li>
-    <li>2019 – 2020：澳大利亚悉尼大学 访问学者</li>
-    <li>2017 – 2021：中国科学院沈阳应用生态研究所 副研究员</li>
-    <li>2015 – 2017：中国科学院沈阳应用生态研究所 助理研究员</li>
-  </ul>
-
-  <h4><strong>教育经历</strong></h4>
-  <ul>
-    <li>2010 – 2015：中国科学院沈阳应用生态研究所 生态学 博士（硕博连读）</li>
-    <li>2012 – 2013：美国普渡大学 联合培养</li>
-    <li>2006 – 2010：曲阜师范大学 生物学 学士</li>
-  </ul>
-
-  <h4><strong>学术任职</strong></h4>
-  <ul>
-    <li>《Global Change Biology》编委</li>
-    <li>《Plant and Soil》领域编辑</li>
-    <li>中国植物营养与肥料学会 理事</li>
-    <li>中国土壤学会 会员</li>
+    <li><strong>研究生：</strong>2023级硕士 张三、2024级博士 李四</li>
+    <li><strong>本科生：</strong>王五、赵六</li>
   </ul>
