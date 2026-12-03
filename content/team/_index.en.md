@@ -1,10 +1,6 @@
 ---
 title: "Team"
-type: landing
-sections:
-  - block: profile
-    content:
-      username: admin
+layout: team
 ---
 
 ### Lab Members
