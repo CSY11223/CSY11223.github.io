@@ -27,6 +27,7 @@ title = "Wang Lab"
       unsafe = true  # <-- 加上这一行，允许渲染 HTML 标签
 
 # ----------------- 顶部导航栏菜单配置 -----------------
+# ----------------- 顶部导航栏菜单配置 -----------------
 [menu]
   [[menu.main]]
     name = "Home"
@@ -54,7 +55,7 @@ title = "Wang Lab"
     [menu.main.params]
       en = "Publications"
       zh = "发表论文"
-      
+
   [[menu.main]]
     name = "Announcements"
     url = "/announcements/"
