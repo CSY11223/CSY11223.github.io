@@ -5,5 +5,7 @@ pages:
     url: /team/
   - name: 发表论文
     url: /publications/
+  - name: 通知公告
+    url: /announcements/
   - name: 加入我们
     url: /join/
