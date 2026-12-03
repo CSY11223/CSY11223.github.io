@@ -1,10 +1,6 @@
 ---
 title: "团队成员"
-type: landing
-sections:
-  - block: profile
-    content:
-      username: admin
+layout: team
 ---
 
 ### 课题组成员
