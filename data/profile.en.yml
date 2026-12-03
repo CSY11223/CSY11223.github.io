@@ -1,3 +1,16 @@
+primary_name: "Ruzhen Wang"
+secondary_name: ""
+navbar_name: "Wang Lab"
+
+positions:
+- name: Professor / Ph.D. Supervisor / Academic Vice Dean
+- name: College of Life Sciences, Hebei University
+
+email: "ruzhenwang@hbu.edu.cn"
+github: CSY11223
+
+portrait_url: /assets/images/photos/portrait.jpg
+
 short_bio: >-
   <h4><strong>Principal Investigator (PI)</strong></h4>
   <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
@@ -6,6 +19,6 @@ short_bio: >-
 
   <h4><strong>Lab Members</strong></h4>
   <ul>
-    <li><strong>Graduate Students:</strong> Zhang San, Li Si</li>
+    <li><strong>Graduate Students:</strong> Ph.D. Student Li Si, Master Student Zhang San</li>
     <li><strong>Undergraduate Students:</strong> Wang Wu, Zhao Liu</li>
   </ul>
