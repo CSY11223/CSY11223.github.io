@@ -1,13 +1,7 @@
 {{ define "main" }}
-<div class="row">
-  <!-- 左侧：个人名片（固定占 4 份宽） -->
-  <div class="col-12 col-lg-4 mb-4">
-    {{ partial "widgets/profile_card_mini.html" . }}
-  </div>
-
-  <!-- 右侧：个人简介长文（固定占 8 份宽） -->
-  <div class="col-12 col-lg-8">
-    {{ partial "widgets/profile_card_bio_only.html" . }}
+<div class="row mt-4">
+  <div class="col-12">
+    {{ .Content }}
   </div>
 </div>
 {{ end }}
