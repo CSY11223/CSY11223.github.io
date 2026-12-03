@@ -1,7 +1,13 @@
 ---
 title: "Team"
-date: 2024-01-01
-type: landing
+layout: team
 ---
 
-Here you can showcase your lab group photo, and introduce the PI, postdocs, graduate students, and undergraduates.
+### Lab Members
+
+**Graduate Students:**
+- Ph.D. Student (Class of 2024): Li Si
+- Master Student (Class of 2023): Zhang San
+
+**Undergraduate Students:**
+- Wang Wu, Zhao Liu
