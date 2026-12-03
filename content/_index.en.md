@@ -2,9 +2,7 @@
 title: "Home"
 ---
 
-<div style="text-align: center; margin-bottom: 30px;">
-  <img src="/assets/images/lab_photo.jpg" alt="Lab Group Photo" style="width: 80%; max-width: 800px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-</div>
+![Lab Group Photo](/assets/images/lab_photo.jpg)
 
 ## Welcome to the Wang Lab
 
