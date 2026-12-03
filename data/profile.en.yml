@@ -1,49 +1,11 @@
-primary_name: "Ruzhen Wang"
-secondary_name: ""
-navbar_name: "Wang Lab"
-
-positions:
-- name: Professor / Ph.D. Supervisor / Academic Vice Dean
-- name: College of Life Sciences, Hebei University
-
-email: "ruzhenwang@hbu.edu.cn"
-#github: CSY11223
-
-portrait_url: /assets/images/photos/portrait.jpg
-
 short_bio: >-
-  <h4><strong>Current Position</strong></h4>
-  <ul>
-    <li>Professor, Ph.D. Supervisor, and Academic Vice Dean, College of Life Sciences, Hebei University</li>
-  </ul>
+  <h4><strong>Principal Investigator (PI)</strong></h4>
+  <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
+  <p style="margin-bottom: 5px;"><strong>Research interests:</strong> <em>Grassland Ecosystem Element Cycling; Root Nitrogen Redistribution; Rhizosphere Carbon and Nitrogen Processes</em></p>
+  <p style="margin-bottom: 30px;"><strong>Profiles:</strong> <a href="/en/team/pi/">Full CV (Read More)</a></p>
 
-  <h4><strong>Research Directions</strong></h4>
+  <h4><strong>Lab Members</strong></h4>
   <ul>
-    <li><strong>Grassland Ecosystem Element Cycling:</strong> Focusing on the biogeochemical cycling mechanisms of carbon, nitrogen, and phosphorus in grassland ecosystems and their responses to global change.</li>
-    <li><strong>Root Nitrogen Redistribution:</strong> Investigating the remobilization and transport of root nitrogen, and elucidating the relationship between the reuse of root-stored nitrogen and phosphorus and plant regrowth capacity.</li>
-    <li><strong>Rhizosphere Carbon and Nitrogen Processes:</strong> Unraveling the coupling of carbon and nitrogen cycling in the rhizosphere, and revealing the trade-off between plant carbon investment and nitrogen/phosphorus return.</li>
-  </ul>
-
-  <h4><strong>Professional Experience</strong></h4>
-  <ul>
-    <li>2025 – Present: Professor, College of Life Sciences, Hebei University</li>
-    <li>2021 – 2024: Research Professor, Institute of Applied Ecology, CAS</li>
-    <li>2019 – 2020: Visiting Scholar, The University of Sydney, Australia</li>
-    <li>2017 – 2021: Associate Professor, Institute of Applied Ecology, CAS</li>
-    <li>2015 – 2017: Assistant Professor, Institute of Applied Ecology, CAS</li>
-  </ul>
-
-  <h4><strong>Education</strong></h4>
-  <ul>
-    <li>2010 – 2015: Ph.D. in Ecology, Institute of Applied Ecology, CAS (Combined Master-Ph.D. Program)</li>
-    <li>2012 – 2013: Joint Training, Purdue University, USA</li>
-    <li>2006 – 2010: B.S. in Biology, Qufu Normal University</li>
-  </ul>
-
-  <h4><strong>Academic Appointments</strong></h4>
-  <ul>
-    <li>Editorial Board Member, <em>Global Change Biology</em></li>
-    <li>Subject Editor, <em>Plant and Soil</em></li>
-    <li>Council Member, Chinese Society of Plant Nutrition and Fertilizer</li>
-    <li>Member, Soil Science Society of China</li>
+    <li><strong>Graduate Students:</strong> Zhang San, Li Si</li>
+    <li><strong>Undergraduate Students:</strong> Wang Wu, Zhao Liu</li>
   </ul>
