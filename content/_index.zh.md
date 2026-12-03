@@ -2,23 +2,37 @@
 title: "首页"
 ---
 
-<div style="text-align: center; margin-bottom: 30px;">
-  <img src="/assets/images/lab_photo.jpg" alt="课题组大合影" style="width: 80%; max-width: 800px; border-radius: 8px;">
+<div style="background-color: #ffffff; padding: 40px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-radius: 8px; margin-top: 20px;">
+
+  <h1 style="font-size: 2.5rem; font-weight: normal; margin-bottom: 40px;">课题组主页</h1>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 50px; align-items: flex-start;">
+    
+    <!-- 左侧大合影 -->
+    <div style="flex: 1; min-width: 350px;">
+      <img src="/assets/images/lab_photo.jpg" alt="课题组大合影" style="width: 100%; border-radius: 4px; object-fit: cover;">
+    </div>
+
+    <!-- 右侧新闻列表 -->
+    <div style="flex: 1; min-width: 350px;">
+      <h2 style="color: #800000; font-style: italic; font-weight: normal; font-size: 1.8rem; margin-bottom: 25px;">News</h2>
+      
+      <ul style="list-style-type: none; padding-left: 0; line-height: 1.8; font-size: 1.05rem; color: #333;">
+        <li style="margin-bottom: 25px;">
+          <span style="color: #555; font-family: monospace; font-size: 0.9em; margin-right: 5px;">2024/09/01</span><br>
+          课题组新增3名硕士研究生。欢迎新同学！点击 <a href="/zh/team/" style="color: #800000; text-decoration: underline;">PEOPLE</a> 页面了解更多。
+        </li>
+        <li style="margin-bottom: 25px;">
+          <span style="color: #555; font-family: monospace; font-size: 0.9em; margin-right: 5px;">2024/05/20</span><br>
+          祝贺王老师获得国家优秀青年科学基金项目！
+        </li>
+        <li style="margin-bottom: 25px;">
+          <span style="color: #555; font-family: monospace; font-size: 0.9em; margin-right: 5px;">2024/03/15</span><br>
+          课题组最新研究成果在 <em>Global Change Biology</em> 发表！<br>
+          <a href="#" style="color: #800000; text-decoration: underline;">阅读更多 ></a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
 </div>
-
-## 欢迎来到王汝振课题组
-
-本课题组依托河北大学生命科学学院，聚焦草地生态系统元素循环与根际微生态过程。课题组致力于揭示植物-土壤系统中碳、氮、磷等元素的生物地球化学循环机制，为草地生态系统的可持续管理提供理论支撑。
-
-### 主要研究方向
-
-* **草地生态系统元素循环**：探究全球变化背景下草地碳氮磷循环的响应机制。
-* **根氮再分配机制**：解析根系氮素回收、转运及其对作物氮素利用效率的贡献。
-* **根际碳氮过程与调控**：量化根际沉积碳分解与植物碳“投资”的权衡关系。
-
-### 课题组动态
-
-* **2024-05**：祝贺王老师获得国家优秀青年科学基金项目！
-* **2024-09**：课题组新增3名硕士研究生。
-
-> 点击顶部导航栏的“团队”可查看导师详细履历及课题组成员信息。
