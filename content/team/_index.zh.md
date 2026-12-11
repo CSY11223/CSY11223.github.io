@@ -11,11 +11,11 @@ title: "团队成员"
 
   <!-- 右侧信息 -->
   <div style="flex: 1; min-width: 300px; line-height: 1.8;">
-    <h3 style="margin-top: 0; margin-bottom: 5px;">王汝振 (Ruzhen Wang)</h3>
-    <p style="margin-bottom: 5px; font-style: italic;"><strong>Principal Investigator</strong></p>
-    <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
-    <p style="margin-bottom: 5px;"><strong>Research interest:</strong> Grassland Ecosystem Element Cycling; Root Nitrogen Redistribution; Rhizosphere Carbon and Nitrogen Processes</p>
-    <p style="margin-bottom: 5px;"><strong>Profiles:</strong> <a href="/zh/team/pi/" style="color: #800000; text-decoration: underline;">个人详细履历 (Read More)</a> | <a href="https://github.com/CSY11223" style="color: #800000; text-decoration: underline;">GitHub</a></p>
+    <h3 style="margin-top: 0; margin-bottom: 5px;">王汝振 教授</h3>
+    <p style="margin-bottom: 5px; font-style: italic;"><strong>课题组负责人 (PI) / 博士生导师</strong></p>
+    <p style="margin-bottom: 5px;"><strong>电子邮箱：</strong> ruzhenwang@hbu.edu.cn</p>
+    <p style="margin-bottom: 5px;"><strong>研究方向：</strong>草地生态系统元素循环；根氮再分配机制；根际碳氮过程与调控。</p>
+    <p style="margin-bottom: 5px;"><strong>相关链接：</strong> <a href="/zh/team/pi/" style="color: #800000; text-decoration: underline;">个人详细履历</a> | <a href="https://github.com/CSY11223" style="color: #800000; text-decoration: underline;">GitHub 主页</a></p>
   </div>
 
 </div>
