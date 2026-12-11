@@ -1,29 +1,28 @@
 ---
-title: "王汝振 教授"
+title: "团队成员"
 ---
 
-### 现任职位
-* 河北大学生命科学学院 教授、博士生导师、学术副院长
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; margin-top: 20px;">
+  
+  <!-- 左侧照片 -->
+  <div style="flex: 0 0 220px;">
+    <img src="/assets/images/photos/portrait.jpg" alt="王汝振" style="width: 100%; border-radius: 4px; object-fit: cover;">
+  </div>
 
-### 研究方向
-* **草地生态系统元素循环**：聚焦草地生态系统碳、氮、磷等元素的生物地球化学循环机制及其对全球变化的响应。
-* **根氮再分配机制**：探究植物根系氮素的回收、转运与再分配过程，阐明根系储积氮磷的再利用与再生能力的关系。
-* **根际碳氮过程与调控**：解析根际微域碳氮耦合过程及根际沉积碳分解的量化方法。
+  <!-- 右侧信息 -->
+  <div style="flex: 1; min-width: 300px; line-height: 1.8;">
+    <h3 style="margin-top: 0; margin-bottom: 5px;">王汝振 教授</h3>
+    <p style="margin-bottom: 5px; font-style: italic;"><strong>课题组负责人 (PI) / 博士生导师</strong></p>
+    <p style="margin-bottom: 5px;"><strong>电子邮箱：</strong> ruzhenwang@hbu.edu.cn</p>
+    <p style="margin-bottom: 5px;"><strong>研究方向：</strong>草地生态系统元素循环；根氮再分配机制；根际碳氮过程与调控。</p>
+    <p style="margin-bottom: 5px;"><strong>相关链接：</strong> <a href="/zh/team/pi/" style="color: #800000; text-decoration: underline;">个人详细履历</a></p>
+  </div>
 
-### 工作经历
-* 2025 – 至今：河北大学生命科学学院 教授
-* 2021 – 2024：中国科学院沈阳应用生态研究所 研究员
-* 2019 – 2020：澳大利亚悉尼大学 访问学者
-* 2017 – 2021：中国科学院沈阳应用生态研究所 副研究员
-* 2015 – 2017：中国科学院沈阳应用生态研究所 助理研究员
+</div>
 
-### 教育经历
-* 2010 – 2015：中国科学院沈阳应用生态研究所 生态学 博士（硕博连读）
-* 2012 – 2013：美国普渡大学 联合培养
-* 2006 – 2010：曲阜师范大学 生物学 学士
+<hr style="margin: 40px 0; border-top: 1px solid #eaeaea;">
 
-### 学术任职
-* 《Global Change Biology》编委
-* 《Plant and Soil》领域编辑
-* 中国植物营养与肥料学会 理事
-* 中国土壤学会 会员
+### 课题组成员
+
+* **研究生：** 2024级博士 李四、2023级硕士 张三
+* **本科生：** 王五、赵六
