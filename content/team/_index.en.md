@@ -11,11 +11,11 @@ title: "Team"
 
   <!-- Info -->
   <div style="flex: 1; min-width: 300px; line-height: 1.8;">
-    <h3 style="margin-top: 0; margin-bottom: 5px;">Ruzhen Wang (王汝振)</h3>
+    <h3 style="margin-top: 0; margin-bottom: 5px;">Ruzhen Wang</h3>
     <p style="margin-bottom: 5px; font-style: italic;"><strong>Principal Investigator</strong></p>
     <p style="margin-bottom: 5px;"><strong>Email:</strong> ruzhenwang@hbu.edu.cn</p>
     <p style="margin-bottom: 5px;"><strong>Research interest:</strong> Grassland Ecosystem Element Cycling; Root Nitrogen Redistribution; Rhizosphere Carbon and Nitrogen Processes</p>
-    <p style="margin-bottom: 5px;"><strong>Profiles:</strong> <a href="/en/team/pi/" style="color: #800000; text-decoration: underline;">Full CV (Read More)</a> | <a href="https://github.com/CSY11223" style="color: #800000; text-decoration: underline;">GitHub</a></p>
+    <p style="margin-bottom: 5px;"><strong>Profiles:</strong> <a href="/en/team/pi/" style="color: #800000; text-decoration: underline;">Full CV (Read More)</a></p>
   </div>
 
 </div>
