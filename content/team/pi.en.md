@@ -1,5 +1,6 @@
 ---
 title: "Prof. Ruzhen Wang"
+url: "/en/team/pi/
 ---
 
 ### Current Position
