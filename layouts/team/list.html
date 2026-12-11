@@ -1,20 +1,5 @@
 {{ define "main" }}
 <div class="container my-5">
-  <div class="row">
-    <!-- 左侧：王老师个人名片 -->
-    <div class="col-12 col-lg-4 mb-4">
-      {{ partial "widgets/profile_card_mini.html" . }}
-    </div>
-
-    <!-- 右侧：上方简介 + 下方成员名单 -->
-    <div class="col-12 col-lg-8">
-      {{ partial "widgets/profile_card_bio_only.html" . }}
-      
-      <!-- 强制把成员名单放在简历正下方，并加一条分割线 -->
-      <div class="mt-5 pt-4 border-top">
-        {{ .Content }}
-      </div>
-    </div>
-  </div>
+  {{ .Content }}
 </div>
 {{ end }}
